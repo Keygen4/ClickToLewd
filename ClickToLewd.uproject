@@ -12,14 +12,6 @@
 			]
 		},
 		{
-			"Name": "ModelContextProtocol",
-			"Enabled": true
-		},
-		{
-			"Name": "AllToolsets",
-			"Enabled": true
-		},
-		{
 			"Name": "MetaHuman",
 			"Enabled": true,
 			"SupportedTargetPlatforms": [
@@ -51,29 +43,11 @@
 			"Enabled": true
 		},
 		{
-			"Name": "MetaHumanCoreML",
-			"Enabled": true,
-			"SupportedTargetPlatforms": [
-				"Mac",
-				"IOS",
-				"TVOS",
-				"VisionOS"
-			]
-		},
-		{
 			"Name": "MetaHumanCharacter",
 			"Enabled": true
 		},
 		{
 			"Name": "MetaHumanCharacterUAF",
-			"Enabled": true
-		},
-		{
-			"Name": "MetaHumanCrowd",
-			"Enabled": true
-		},
-		{
-			"Name": "MetaHumanGenerator",
 			"Enabled": true
 		},
 		{
